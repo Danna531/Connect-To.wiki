@@ -17,7 +17,8 @@ El diagrama de contexto representa a Connect-To como el sistema central y muestr
 
 ### Diagrama
 
-> Insertar aquí el Diagrama de Contexto de Connect-To.
+<img width="1448" height="1086" alt="ChatGPT Image 16 sept 2026, 21_38_39" src="https://github.com/user-attachments/assets/64c7104b-9e3d-4ef6-b89c-c998cb73e72b" />
+
 
 ---
 
@@ -35,4 +36,5 @@ Entre las entidades principales del sistema se encuentran los usuarios, estudian
 
 El modelo relacional representa la estructura lógica de la base de datos de Connect-To, incluyendo las tablas, atributos, claves primarias, claves foráneas y relaciones necesarias para almacenar la información del sistema.
 
-> Insertar aquí el Modelo Relacional de Connect-To.
+<img width="1122" height="934" alt="connect-to-relacional (1) drawio" src="https://github.com/user-attachments/assets/e06c8fe2-7c1b-4da5-9ee1-18a33034eba1" />
+
