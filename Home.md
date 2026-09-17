@@ -8,7 +8,7 @@ La plataforma permite el registro de estudiantes y monitores, la validación aca
 
 ## Startup
 
-**Nombre:** [Nexa Learning]
+**Nombre:** Nexa Learning
 
 ## Equipo
 
